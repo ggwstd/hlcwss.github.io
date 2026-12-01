@@ -6164,3 +6164,13 @@ blockquote.pullquote.right {
 ::-webkit-scrollbar-thumb{background:#bcd9ef;border-radius:6px}
 ::-webkit-scrollbar-thumb:hover{background:#49b1f5}
 ::selection{background:#cfe8fa}
+
+/* ===== zhizhi-card-color-fix 2026-12-01 =====
+   首页文章卡文字配色：标题深蓝、正文蓝灰、日期与分类标签行浅蓝灰，不再全黑 */
+#recent-posts .recent-post-item .recent-post-info .article-title{color:#1565a8!important;font-weight:700}
+#recent-posts .recent-post-item .recent-post-info .article-title:hover{color:#49b1f5!important}
+#recent-posts .recent-post-item .recent-post-info .content{color:#49657c!important}
+#recent-posts .recent-post-item .article-meta-wrap{color:#7d99b0!important}
+#recent-posts .recent-post-item .article-meta-wrap .zz-tax a,
+#recent-posts .recent-post-item .zz-tax a{color:#2f8fd4!important}
+#recent-posts .recent-post-item{border-left:4px solid #49b1f5}
