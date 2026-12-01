@@ -6134,3 +6134,33 @@ blockquote.pullquote.right {
   display: none;
   background: rgba(0,0,0,0.6);
 }
+
+/* ===== zhizhi-theme-beautify 2026-12-01 =====
+   全站主题美化：只作用于开屏图片以下的正文区、侧边栏、页脚，不动开屏图与标题区 */
+#content-inner{background:#f4f8fb;padding-top:28px;padding-bottom:10px}
+.layout{max-width:1200px}
+.recent-post-item{background:#fff;border:1px solid #e8f0f7;border-radius:14px;box-shadow:0 3px 14px rgba(31,68,120,.08);padding:20px 22px;margin-bottom:18px;transition:transform .25s ease,box-shadow .25s ease}
+.recent-post-item:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(31,68,120,.15)}
+.recent-post-item .article-title{color:#1f4e79;font-weight:700;transition:color .2s ease}
+.recent-post-item .article-title:hover{color:#2f8fd4}
+.recent-post-item .content{color:#42566b;line-height:1.85}
+.article-meta-wrap{color:#7f97ab}
+.card-widget{border:1px solid #e8f0f7;border-radius:14px!important;box-shadow:0 3px 14px rgba(31,68,120,.08)!important}
+.card-widget .item-headline{color:#1f4e79;font-weight:700}
+.card-widget .item-headline i{color:#49b1f5}
+.aside-list-item .title{color:#2c4a66;transition:color .2s ease}
+.aside-list-item .title:hover{color:#2f8fd4}
+#card-info-btn{background:linear-gradient(135deg,#49b1f5,#6dd5c4)!important;border-radius:10px!important;transition:opacity .2s ease}
+#card-info-btn:hover{opacity:.88}
+#pagination .page-number,#pagination .extend{border-radius:9px}
+#pagination .page-number.current{background:#49b1f5;color:#fff}
+#article-container a{color:#2f8fd4}
+#article-container h1,#article-container h2,#article-container h3{color:#1f4e79}
+#footer{background:linear-gradient(135deg,#49b1f5,#6dd5c4)}
+#footer-wrap{color:#fff;padding:26px 16px}
+#footer-wrap a{color:#fff;text-decoration:underline}
+#rightside button{border-radius:10px;box-shadow:0 3px 10px rgba(31,68,120,.18)}
+::-webkit-scrollbar{width:9px;height:9px}
+::-webkit-scrollbar-thumb{background:#bcd9ef;border-radius:6px}
+::-webkit-scrollbar-thumb:hover{background:#49b1f5}
+::selection{background:#cfe8fa}
